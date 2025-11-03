@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFF</color>
+    <color name="purple_700">#6200EE</color>
+    <color name="row_background_light">#F3E5F5</color> <!-- light lavender -->
+    <color name="row_background_dark">#E1BEE7</color> <!-- slightly darker -->
+    <color name="gray">#BDBDBD</color>
+</resources>
